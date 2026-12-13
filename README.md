@@ -1,5 +1,8 @@
 # YM Music
 
+> **[项目演变与接手指南](docs/PROJECT_HISTORY.md)** · 基于 LX Music Desktop 的桌面界面改版。优先核对播放器控件、定时面板和更新来源；上游不等于本分支的发行版。 首页早期的 v2.12.3 之后还发布过 v2.12.8。
+
+
 YM Music 是基于 [LX Music Desktop](https://github.com/lyswhut/lx-music-desktop) fork 后继续调整的桌面音乐播放器分支。
 
 这个分支的主要目标是美化和整理桌面端 UI，让播放详情页、播放栏、搜索页、歌单页、排行榜、设置页和常用弹层看起来更现代、更清楚、更适合日常使用。核心播放能力、音乐源能力、同步与下载等基础功能主要继承自 LX Music。
